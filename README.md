@@ -1,9 +1,7 @@
 ### Hi, I'm Nischal!
 
 <p align="center">
-  <a href="https://git-wrapped.com/profiles/Nischa1Mv">
-    <img src="https://git-wrapped.com/api/github/wrapped-card?username=Nischa1Mv&theme=0" alt="My 2026 GitHub Wrapped" width="100%" />
-  </a>
+  <img src="https://git-wrapped.com/api/github/wrapped-card?username=Nischa1Mv&theme=0" alt="My 2026 GitHub Wrapped" width="100%" />
 </p>
 
 ---
